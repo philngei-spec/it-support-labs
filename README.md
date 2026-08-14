@@ -54,3 +54,15 @@ Each lab will include:
 ## Disclaimer
 
 These labs are completed in a personal learning environment. Any names, accounts, devices, IP addresses, and organisations used in examples are fictional or anonymised.
+
+## Completed Service Desk Simulations
+
+### 01 – Desktop Hardware Failure
+Diagnosed a critical desktop hardware failure through systematic troubleshooting and documented the resolution.
+
+[View Lab →](service-desk-simulations/01-desktop-hardware-failure/README.md)
+
+### 02 – Floor 3 Network Outage
+Investigated a critical network outage affecting multiple users, isolated the fault to the Floor 3 network switch, restored connectivity, and verified service restoration with the affected user.
+
+[View Lab →](service-desk-simulations/02-floor-3-network-outage/README.md)
