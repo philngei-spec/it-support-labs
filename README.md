@@ -83,3 +83,17 @@ Resolved a high-priority time configuration incident affecting a user's meetings
 [View Lab →](service-desk-simulations/05-incorrect-time-zone/README.md)
 
 
+### 06 – Department Transfer Access
+Updated a user's directory group membership following a department transfer, removing previous Engineering access and provisioning the required IT Infrastructure access.
+
+[View Lab →](service-desk-simulations/06-department-transfer-access/README.md)
+
+### 07 – New Employee Account Setup
+Created a new employee directory account and provisioned Engineering, VPN and code repository access based on the user's role requirements.
+
+[View Lab →](service-desk-simulations/07-new-employee-account-setup/README.md)
+
+### 08 – Laptop Black Screen
+Diagnosed a laptop stuck in a sleep/power state and guided the user through a hard reset to successfully restore normal operation.
+
+[View Lab →](service-desk-simulations/08-laptop-black-screen/README.md)
