@@ -66,3 +66,20 @@ Diagnosed a critical desktop hardware failure through systematic troubleshooting
 Investigated a critical network outage affecting multiple users, isolated the fault to the Floor 3 network switch, restored connectivity, and verified service restoration with the affected user.
 
 [View Lab →](service-desk-simulations/02-floor-3-network-outage/README.md)
+
+### 03 – Marketing Network Drive Access
+Resolved a Marketing Department shared-drive access incident by verifying VPN connectivity, identifying an incorrect network path, and restoring access to the required files and templates.
+
+[View Lab →](service-desk-simulations/03-marketing-network-drive-access/README.md)
+
+### 04 – Office-Wide Printer Outage
+Investigated a high-impact printing outage affecting the entire office. Verified connectivity and services, identified the affected print server, restored it to service, and confirmed successful printing with the user.
+
+[View Lab →](service-desk-simulations/04-office-wide-printer-outage/README.md)
+
+### 05 – Incorrect Time Zone
+Resolved a high-priority time configuration incident affecting a user's meetings and file timestamps. Corrected the Windows time zone to Central Time, synchronized the system clock, and confirmed the issue was resolved.
+
+[View Lab →](service-desk-simulations/05-incorrect-time-zone/README.md)
+
+
